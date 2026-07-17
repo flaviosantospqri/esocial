@@ -1,0 +1,2 @@
+export const COMPANY_PROVIDER = Symbol('COMPANY_PROVIDER');
+export const WORKER_PROVIDER = Symbol('WORKER_PROVIDER');
